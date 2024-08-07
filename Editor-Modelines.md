@@ -33,4 +33,5 @@ For these variables, there are three types of supported values:
 | replace-tabs      | BOOL    |                      | If enabled, use spaces to indent. If disabled, use tabs    | 0.4.0         |
 | tab-width         | INTEGER | Must be non-negative | Display width of tabs (in characters)                      | 0.4.0         |
 | show-line-numbers | STRING  |                      | One of `both`, `primary` or `none`                         | 0.5.0         |
+| indent-mode       | STRING  |                      | Auto-indentation mode. One of `none`, `normal` or `smart`  | 0.6.0         |
  
