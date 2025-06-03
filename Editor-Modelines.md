@@ -25,14 +25,16 @@ For these variables, there are three types of supported values:
 * INTEGER: any decimal integer value (although some variables may have additional restrictions).
 * STRING: everything else.
 
-| Variable Name     | Type    | Restrictions         | Description                                                | Since Version |
-| ----------------- | ------- | -------------------- | ---------------------------------------------------------- | ------------- |
-| font              | STRING  |                      | Name of font family to use for file text in the editor     | 0.4.0         |
-| font-size         | INTEGER | Must be positive     | Size in points for font to use for file text in the editor | 0.4.0         |
-| indent-width      | INTEGER | Must be non-negative | If indenting with spaces, the number of spaces used        | 0.4.0         |
-| replace-tabs      | BOOL    |                      | If enabled, use spaces to indent. If disabled, use tabs    | 0.4.0         |
-| tab-width         | INTEGER | Must be non-negative | Display width of tabs (in characters)                      | 0.4.0         |
-| show-line-numbers | STRING  |                      | One of `both`, `primary` or `none`                         | 0.5.0         |
-| indent-mode       | STRING  |                      | Auto-indentation mode. One of `none`, `normal` or `smart`  | 0.6.0         |
-| auto-brackets     | BOOL    |                      | If enabled, automatically inserts closing brackets         | 0.9.0         |
+| Variable Name            | Type    | Restrictions         | Description                                                | Since Version |
+| ------------------------ | ------- | -------------------- | ---------------------------------------------------------- | ------------- |
+| font                     | STRING  |                      | Name of font family to use for file text in the editor     | 0.4.0         |
+| font-size                | INTEGER | Must be positive     | Size in points for font to use for file text in the editor | 0.4.0         |
+| indent-width             | INTEGER | Must be non-negative | If indenting with spaces, the number of spaces used        | 0.4.0         |
+| replace-tabs             | BOOL    |                      | If enabled, use spaces to indent. If disabled, use tabs    | 0.4.0         |
+| tab-width                | INTEGER | Must be non-negative | Display width of tabs (in characters)                      | 0.4.0         |
+| show-line-numbers        | STRING  |                      | One of `both`, `primary` or `none`                         | 0.5.0         |
+| indent-mode              | STRING  |                      | Auto-indentation mode. One of `none`, `normal` or `smart`  | 0.6.0         |
+| auto-brackets            | BOOL    |                      | If enabled, automatically inserts closing brackets         | 0.9.0         |
+| auto-trigger-completions | BOOL    |                      | If enabled, automatically show auto-complete suggestions   | 0.10.0        |
+| scheme                   | STRING  |                      | One of `auto`, `light` or `dark`                           | 0.10.0        |
  
